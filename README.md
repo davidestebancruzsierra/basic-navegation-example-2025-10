@@ -1,1 +1,0 @@
-# basic-navegation-example-2025-10
